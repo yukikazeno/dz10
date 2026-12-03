@@ -1,0 +1,21 @@
+<Solution>
+  <Folder Name="/Latypova/">
+    <Project Path="Task1/Task1.csproj" Id="3d08e2f7-2fb4-418a-b880-222b81a3b0f8" />
+    <Project Path="Task2/Task2.csproj" Id="67b1cc91-a115-47fc-b408-b73c3ad4346e" />
+  </Folder>
+  <Folder Name="/Tumakov/" />
+  <Folder Name="/Tumakov/LabWork11/" />
+  <Folder Name="/Tumakov/LabWork11/Classwork11/">
+    <Project Path="BankLibrary/BankLibrary.csproj" />
+    <Project Path="Tumakov/TumakovClasswork.csproj" />
+  </Folder>
+  <Folder Name="/Tumakov/LabWork11/Homework11/">
+    <Project Path="BuildLibrary/BuildLibrary.csproj" Id="0a71d2d6-b8d6-4ab1-9be8-d93e5c139716" />
+    <Project Path="TumakovHomework11/TumakovHomework11.csproj" Id="50ff3397-9d8a-4569-8ffa-106f48eeab3f" />
+  </Folder>
+  <Folder Name="/Tumakov/LabWork12/">
+    <Project Path="ClassTask12.2/ClassTask12.2.csproj" Id="30ca367a-df95-457f-a2f0-f79c22d3df51" />
+    <Project Path="HomeTask12.1/HomeTask12.1.csproj" Id="96ab3c62-6bbe-4e69-92b8-3fa8f0dca18c" />
+    <Project Path="HomeTask12.2/HomeTask12.2.csproj" Id="b5e49bba-29c7-4657-a70c-6f18cdbcbaae" />
+  </Folder>
+</Solution>
