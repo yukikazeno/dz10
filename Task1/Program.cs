@@ -2,7 +2,6 @@
 {
     class Program
     {
-        // 1. Загрузка и проверка списка студентов и групп
         static bool TryLoadGroups(
             FileStorage storage,
             LotteryService lottery,
@@ -27,7 +26,6 @@
             return true;
         }
 
-        // 2. Ввод и проверка данных о новом мероприятии
         static bool TryReadEventInfo(out string eventName, out string eventDate, out int perGroupCount)
         {
             eventName = string.Empty;
@@ -50,7 +48,6 @@
             return true;
         }
 
-        // 3. Запрос списка добровольцев
         static List<string> ReadVolunteers(LotteryService lottery)
         {
             Console.WriteLine("Введите ФИО желающих участвовать самостоятельно через запятую (или нажмите Enter, чтобы пропустить):");
@@ -58,7 +55,6 @@
             return lottery.ParseVolunteers(volunteersInput);
         }
 
-        // 4. Проведение розыгрыша по всем группам
         static List<Student> RunLotteryForAllGroups(
             Dictionary<string, List<Student>> groups,
             int perGroupCount,
