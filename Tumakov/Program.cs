@@ -22,7 +22,6 @@ namespace Tumakov
                 account1.DisplayInfo();
             }
 
-            accountFabric.DeleteBankAccount(accNum2);
 
             Console.WriteLine("\nОставшиеся счета в фабрике");
             accountFabric.GetAccountsInfo();
@@ -43,6 +42,9 @@ namespace Tumakov
             Console.WriteLine($"acc1.Equals(acc2): {acc1.Equals(acc2)}");
             Console.WriteLine($"Хеш-код acc1: {acc1.GetHashCode()}");
             Console.WriteLine($"Хеш-код acc2: {acc2.GetHashCode()}");
+
+            accountFabric.DeleteBankAccount(accNum2);
+            accountFabric.GetAccountsInfo();
 
             Console.ReadKey();
         }
